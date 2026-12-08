@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameStore — магазин компьютерных игр</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">GameStore</div>
+
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#games">Игры</a>
+        <a href="#about">О магазине</a>
+        <a href="#contacts">Контакты</a>
+    </nav>
+</header>
+
+<section class="banner" id="home">
+    <div class="banner-content">
+        <h1>Мир компьютерных игр</h1>
+        <p>Выбирай любимые игры и открывай новые миры!</p>
+        <a href="#games" class="button">Смотреть игры</a>
+    </div>
+</section>
+
+<section class="games-section" id="games">
+    <h2>Популярные игры</h2>
+
+    <input type="text" id="search" placeholder="Поиск игры...">
+
+    <div class="games">
+
+        <div class="game-card">
+            <img src="img/GTA5.jpg" alt="GTA 5">
+            <h3>Grand Theft Auto V</h3>
+            <p>Цена: 1499 ₽</p>
+            <button onclick="addToCart()">В корзину</button>
+        </div>
+
+        <div class="game-card">
+            <img src="img/RDR2.jpg" alt="Red Dead Redemption 2">
+            <h3>Red Dead Redemption 2</h3>
+            <p>Цена: 1999 ₽</p>
+            <button onclick="addToCart()">В корзину</button>
+        </div>
+
+        <div class="game-card">
+            <img src="img/CYBER.jpg" alt="Cyberpunk 2077">
+            <h3>Cyberpunk 2077</h3>
+            <p>Цена: 1799 ₽</p>
+            <button onclick="addToCart()">В корзину</button>
+        </div>
+
+        <div class="game-card">
+            <img src="img/PORTAL2.jpg" alt="Portal 2">
+            <h3>Portal 2</h3>
+            <p>Цена: 499 ₽</p>
+            <button onclick="addToCart()">В корзину</button>
+        </div>
+
+        <div class="game-card">
+            <img src="img/WITHER.jpg" alt="The Witcher 3">
+            <h3>The Witcher 3: Wild Hunt</h3>
+            <p>Цена: 999 ₽</p>
+            <button onclick="addToCart()">В корзину</button>
+        </div>
+
+        <div class="game-card">
+            <img src="img/ELDEN RING.jpg" alt="Elden Ring">
+            <h3>Elden Ring</h3>
+            <p>Цена: 2499 ₽</p>
+            <button onclick="addToCart()">В корзину</button>
+        </div>
+
+        <div class="game-card">
+            <img src="img/HORIZON.jpg" alt="Forza Horizon 5">
+            <h3>Forza Horizon 5</h3>
+            <p>Цена: 1899 ₽</p>
+            <button onclick="addToCart()">В корзину</button>
+        </div>
+
+        <div class="game-card">
+            <img src="img/LEFT 4.jpg" alt="Left 4 Dead 2">
+            <h3>Left 4 Dead 2</h3>
+            <p>Цена: 299 ₽</p>
+            <button onclick="addToCart()">В корзину</button>
+        </div>
+
+    </div>
+
+    <p class="cart">Товаров в корзине: <span id="cart-count">0</span></p>
+</section>
+
+<section class="about" id="about">
+    <h2>О нашем магазине</h2>
+    <img src="img/baner.jpg" alt="Игровое оборудование">
+    <p>
+        GameStore — это магазин компьютерных игр.
+        Здесь пользователи могут посмотреть каталог,
+        ознакомиться с ценами и выбрать интересующие игры.
+    </p>
+</section>
+
+<section class="contacts" id="contacts">
+    <h2>Контакты</h2>
+    <p>Email: gamestore@example.com</p>
+    <p>Телефон: +7 (900) 123-45-67</p>
+</section>
+
+<footer>
+    <p>© 2026 GameStore. Все права защищены.</p>
+</footer>
+</body>
+</html>
